@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: monday-app
+    env: node
+    buildCommand: npm install
+    startCommand: node backend/server.js
